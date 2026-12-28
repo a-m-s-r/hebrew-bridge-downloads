@@ -1,4 +1,4 @@
-ATECH-HEBREW-v1	1
+ATECH-HEBREW-v1	2
 es	ui	Continuar	המשיכי
 es	ui	Comprobar	בדקי
 es	ui	Abrir el cofre	פתחי את התיבה
@@ -10,3 +10,211 @@ es	base	té	תה
 es	base	por favor	בבקשה
 en	ui	Continue	המשיכי
 en	ui	Check	בדקי
+es	ui	Cancelar	ביטול
+es	ui	Cerrar	סגירה
+es	ui	EMPEZAR	התחילי
+es	ui	NO, GRACIAS	לא, תודה
+es	ui	AHORA NO	לא עכשיו
+es	ui	Entendido	הבנתי
+es	ui	QUIZÁS MÁS TARDE	אולי מאוחר יותר
+es	ui	Sigue aprendiendo	המשיכי ללמוד
+es	ui	Salir	יציאה
+es	ui	NUEVO	חדש
+es	ui	Buscar	חיפוש
+es	ui	Aceptar	אישור
+es	ui	OK	אישור
+es	ui	Más	עוד
+es	ui	Borrar	מחיקה
+es	ui	Enviar	שליחה
+es	ui	Seguir	מעקב
+es	ui	Permitir	לאפשר
+es	ui	¡Bien hecho!	כל הכבוד!
+es	ui	Agrega amigos	הוסיפי חברים
+es	ui	Volver a intentar	נסי שוב
+es	ui	Ocurrió un error. Intenta de nuevo más tarde.	אירעה שגיאה. נסי שוב מאוחר יותר.
+es	ui	Error	שגיאה
+es	ui	Volver	חזרה
+es	ui	GENIAL	מעולה
+es	ui	Ajedrez	שחמט
+es	ui	Enviado	נשלח
+es	ui	Activar	הפעלה
+es	ui	Escuchar	האזנה
+es	ui	Siguiendo	במעקב
+es	ui	¡Perfecto!	מושלם!
+es	ui	Contáctenos	יצירת קשר
+es	ui	EMPIEZA AHORA	התחילי עכשיו
+es	ui	¡Lo lograste!	הצלחת!
+es	ui	Recibe tu recompensa	קבלי את התגמול שלך
+es	ui	Otros	אחרים
+es	ui	ÉPICO	נדיר במיוחד
+es	ui	Cursos	קורסים
+es	ui	SALTAR	דלגי
+es	ui	Nombre	שם
+es	ui	¡Bien!	יפה!
+es	ui	Música	מוזיקה
+es	ui	Guardar	שמירה
+es	ui	Obtener	לקבל
+es	ui	Energía	אנרגיה
+es	ui	Invitar	הזמנה
+es	ui	Japonés	יפנית
+es	ui	Recarga	מילוי מחדש
+es	ui	ADELANTE	קדימה
+es	ui	Rechazar	דחייה
+es	ui	Eliminar	הסרה
+es	ui	Novedades	מה חדש
+es	ui	Cargando…	בטעינה…
+es	ui	Compartir	שיתוף
+es	ui	Practicar	תרגול
+es	ui	Ver todos	הצגת הכול
+es	ui	Individual	אישי
+es	ui	Reintentar	נסי שוב
+es	ui	Desconocido	לא ידוע
+es	ui	¡Excelente!	מצוין!
+es	ui	No permitir	לא לאפשר
+es	ui	Comentarios	תגובות
+es	ui	Matemáticas	מתמטיקה
+es	ui	Configuración	הגדרות
+es	ui	NO DISPONIBLE	לא זמין
+es	ui	Iniciar sesión	כניסה לחשבון
+es	ui	EMPEZAR LECCIÓN	התחילי שיעור
+es	ui	¡Algo salió mal!	משהו השתבש!
+es	ui	Intenta de nuevo	נסי שוב
+es	ui	NOS VEMOS MAÑANA	נתראה מחר
+es	ui	Intentar de nuevo	נסי שוב
+es	ui	Recibir recompensa	קבלי את התגמול
+es	ui	Cancelar invitación	ביטול הזמנה
+es	ui	Presiona para hablar	לחצי כדי לדבר
+es	ui	Práctica personalizada	תרגול מותאם אישית
+es	ui	¡Completaste el desafío!	השלמת את האתגר!
+es	ui	Contenido de aprendizaje	תוכן לימודי
+es	ui	¡Sigue intentando hasta que lo logres!	המשיכי לנסות עד שתצליחי!
+es	ui	Ruso	רוסית
+es	ui	Zulú	זולו
+es	ui	Hora	שעה
+es	ui	Vídeo	וידאו
+es	ui	Gemas	אבני חן
+es	ui	Radio	רדיו
+es	ui	Listo	מוכנה
+es	ui	Árabe	ערבית
+es	ui	Checo	צ׳כית
+es	ui	Galés	ולשית
+es	ui	Danés	דנית
+es	ui	Hindi	הינדי
+es	ui	Latín	לטינית
+es	ui	Sueco	שוודית
+es	ui	Tamil	טמילית
+es	ui	Turco	טורקית
+es	ui	Xhosa	קוסה
+es	ui	Fecha	תאריך
+es	ui	1 mes	חודש אחד
+es	ui	ahora	עכשיו
+es	ui	Abrir	פתיחה
+es	ui	Jugar	לשחק
+es	ui	Avatar	אווטאר
+es	ui	Copiar	העתקה
+es	ui	Pausar	השהיה
+es	ui	Amigos	חברים
+es	ui	Griego	יוונית
+es	ui	Hebreo	עברית
+es	ui	Navajo	נאוואחו
+es	ui	Polaco	פולנית
+es	ui	Rumano	רומנית
+es	ui	Télugu	טלוגו
+es	ui	Tagalo	טגלוג
+es	ui	Perfil	פרופיל
+es	ui	Repaso	חזרה על החומר
+es	ui	Cuento	סיפור
+es	ui	Omitir	דלגי
+es	ui	Correcto	נכון
+es	ui	Respuesta correcta:	התשובה הנכונה:
+es	ui	Construyendo tu curso…	בונים את הקורס שלך…
+es	ui	¡Completaste el curso!	סיימת את הקורס!
+es	ui	En progreso	בתהליך
+es	ui	Actualización del curso: Aprende nuevas palabras	עדכון הקורס: למדי מילים חדשות
+es	ui	Desafío del día	אתגר יומי
+es	ui	¡Alcanzaste tu meta diaria!	הגעת ליעד היומי!
+es	ui	Vida cotidiana	חיי היומיום
+es	ui	Recordatorios diarios de práctica y de racha	תזכורות יומיות לתרגול ולשמירה על הרצף
+es	ui	¡Completaste un desafío del día!	השלמת אתגר יומי!
+es	ui	Lee el próximo cuento en tu ruta	קראי את הסיפור הבא במסלול שלך
+es	ui	¡Completa el curso para habilitar esta sección!	יש לסיים את הקורס כדי לפתוח את החלק הזה!
+es	ui	¡Practica cada día para evitar que tus habilidades se oxiden!	כדאי לתרגל בכל יום כדי לשמור על המיומנויות!
+es	ui	Recompensas diarias	תגמולים יומיים
+es	ui	¡ALCANZASTE EL OBJETIVO!	הגעת ליעד!
+es	ui	Lección	שיעור
+es	ui	¡Imparable!	אין לעצור אותך!
+es	ui	¡Excelente forma de completar la lección!	דרך מצוינת לסיים את השיעור!
+es	ui	¡Qué puntaje!	איזו תוצאה!
+es	ui	¡Lección perfecta!	שיעור מושלם!
+es	ui	¡Haz una reverencia!	כל הכבוד!
+es	ui	¡Qué buena conversación!	איזו שיחה טובה!
+es	ui	¡Todo un diccionario!	אוצר מילים מרשים!
+es	ui	Mensajes de motivación	הודעות מעודדות
+es	ui	¡Terminaste la lección!	סיימת את השיעור!
+es	ui	Experiencia en lecciones	נקודות ניסיון משיעורים
+es	ui	LECCIÓN NO DISPONIBLE	השיעור אינו זמין
+es	ui	EXP de lección	נקודות ניסיון מהשיעור
+es	ui	¿Saltar aquí?	לדלג לכאן?
+es	ui	Sube de nivel	עלי שלב
+es	ui	Centro de práctica	מרכז התרגול
+es	ui	El Centro de práctica no está disponible en este momento	מרכז התרגול אינו זמין כרגע
+es	ui	Pestaña del Centro de práctica	לשונית מרכז התרגול
+es	ui	No puedes practicar en este momento	אין אפשרות לתרגל כרגע
+es	ui	¡La práctica hace al gran maestro!	תרגול מוביל להצלחה!
+es	ui	Partida de práctica con Óscar	משחק תרגול עם אוסקר
+es	ui	Practicar habilidades matemáticas	תרגול חשבון
+es	ui	Practica conversaciones de la vida real con Lily	תרגלי עם לילי שיחות מחיי היומיום
+es	ui	Práctica: repaso de palabras	תרגול: חזרה על מילים
+es	ui	¡Practiquemos pronto!	נתרגל שוב בקרוב!
+es	ui	¿Hora de practicar?	הגיע הזמן לתרגל?
+es	ui	¿Hoy practicamos?	נתרגל היום?
+es	ui	Práctica: habilidades débiles	תרגול: מיומנויות שדורשות חיזוק
+es	ui	Practica con problemas	תרגלי בעזרת בעיות
+es	ui	¡Se ve genial!	נראה מעולה!
+es	ui	Personaliza tu nombre de usuario	בחירת שם משתמש אישי
+es	ui	Sin seguidores	אין עוקבים
+es	ui	No tienes seguidores	אין לך עוקבים
+es	ui	Debes tener un perfil para agregar amigos	נדרש פרופיל כדי להוסיף חברים
+es	ui	Logros	הישגים
+es	ui	Ninguna	אין
+es	ui	Perfil rechazado	הפרופיל נדחה
+es	ui	¡Sígueme en Duolingo!	עקבי אחריי בדואולינגו!
+es	ui	Perfil en observación	הפרופיל בבדיקה
+es	ui	palabras	מילים
+es	ui	REPASAR	תרגלי שוב
+es	ui	Ejercicio de repaso	תרגיל חזרה
+es	ui	REPASA LA IDEA	חזרי על הרעיון
+es	ui	Repasa vocabulario con tus personajes favoritos	חזרי על אוצר המילים עם הדמויות האהובות עלייך
+es	ui	Repasa tu conversación	חזרי על השיחה שלך
+es	ui	Repasa tu partida	חזרי על המשחק שלך
+es	ui	Repasa tus errores recientes	חזרי על הטעויות האחרונות שלך
+es	ui	Abre otro cofre	פתחי תיבה נוספת
+es	ui	¡Subiste a la zona de ascenso!	עלית לאזור העלייה!
+es	ui	¡Felicitaciones por tu primer día de aprendizaje en Duolingo!	כל הכבוד על יום הלימוד הראשון שלך בדואולינגו!
+es	ui	¡Ya casi alcanzas una semana entera!	כמעט השלמת שבוע שלם!
+es	ui	¡Has avanzado mucho!	התקדמת הרבה!
+es	ui	¡Qué buena racha! ¡Que nada te detenga!	איזה רצף מרשים! להמשיך כך!
+es	ui	¡Qué racha! Practica cada día para mantenerla.	איזה רצף! כדאי לתרגל בכל יום כדי לשמור עליו.
+es	ui	COMPARTE TU RACHA	שתפי את הרצף שלך
+es	ui	Agradecimientos	תודות
+es	ui	Animaciones	אנימציות
+es	ui	cambiar avatar	שינוי אווטאר
+es	ui	Aún no se guardaron los cambios. ¿Quieres salir?	השינויים עדיין לא נשמרו. לצאת?
+es	ui	Seguir editando	המשך עריכה
+es	ui	Contraseña actual equivocada	הסיסמה הנוכחית שגויה
+es	ui	Tu nueva contraseña y la contraseña de confirmación no son iguales.	הסיסמה החדשה וסיסמת האישור אינן זהות.
+es	ui	Política de privacidad	מדיניות פרטיות
+es	ui	Términos	תנאים
+es	ui	Practica tus habilidades	תרגלי את המיומנויות שלך
+es	ui	Alarma de racha	התראת רצף
+es	ui	Racha en peligro	הרצף בסכנה
+es	ui	Calendario de racha	לוח הרצף
+es	ui	Meta de racha	יעד רצף
+es	ui	¡Alcanzaste tu meta de racha!	הגעת ליעד הרצף!
+es	ui	Resumen de la sección	סיכום היחידה
+es	ui	Repaso de la sección	חזרה על היחידה
+es	ui	¿Recuerdas esta sección?	מוכר לך החומר מהיחידה הזאת?
+es	ui	¡Hola! ¡Qué bueno volver a verte!	שלום! איזה כיף לראות אותך שוב!
+es	ui	¡Qué bueno verte! ¿Aprendemos algo nuevo?	איזה כיף לראות אותך! נלמד משהו חדש?
+es	ui	¡Te damos la bienvenida a las Ligas!	ברוכה הבאה לליגות!
+es	ui	¡Hola! Creaste tu perfil con éxito.	שלום! הפרופיל שלך נוצר בהצלחה.
