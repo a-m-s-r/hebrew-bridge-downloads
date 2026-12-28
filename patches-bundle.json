@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-28T15:57:09.714Z",
-  "description": "Atech 0.3.14 adult QA: clear beginner English source label, reviewed mixed-language menu/course/streak corrections outside lessons; 798 data entries, all six combined patches compiled.",
-  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.14/Atech-patch-0.3.14.mpp",
+  "created_at": "2026-12-28T16:12:15.237Z",
+  "description": "Atech 0.3.15 adult QA: course screenshot regressions, 820 reviewed entries, real translation download progress, deferred foreground update check, 171 assertions. Full lesson rendering and APK auto-install unverified.",
+  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.15/Atech-patch-0.3.15.mpp",
   "signature_download_url": "",
-  "version": "0.3.14"
+  "version": "0.3.15"
 }
