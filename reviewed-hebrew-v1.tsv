@@ -1,4 +1,4 @@
-ATECH-HEBREW-v1	5
+ATECH-HEBREW-v1	6
 es	ui	Continuar	המשיכי
 es	ui	Comprobar	בדקי
 es	ui	Abrir el cofre	פתחי את התיבה
@@ -763,3 +763,37 @@ es	base	favor	טובה
 es	base	adiós	להתראות
 es	base	azúcar	סוכר
 es	base	con	עם
+en	ui	Manage Courses	ניהול קורסים
+es	ui	Administrar cursos	ניהול קורסים
+es	ui	Gestionar cursos	ניהול קורסים
+en	ui	Personal	אישי
+es	ui	Personal	אישי
+en	ui	Friends	בין חברים
+en	ui	New courses	קורסים חדשים
+es	ui	Nuevos cursos	קורסים חדשים
+es	ui	Sonidos	צלילים
+en	ui	Sounds	צלילים
+es	ui	Videollamada	שיחת וידאו
+en	ui	Video call	שיחת וידאו
+es	ui	מידע על מדד INGLÉS	מידע על מדד האנגלית
+es	ui	Más sobre tu score de inglés	מידע נוסף על מדד האנגלית שלך
+es	ui	ימי יום	רצף יומי
+es	ui	זה מגיע ל -100 יום כדי לקבל פרס זה.	הגיעי לרצף של 100 ימים כדי לקבל את הפרס הזה.
+es	ui	זה מגיע ל 365 יום כדי לקבל את הפרס הזה.	הגיעי לרצף של 365 ימים כדי לקבל את הפרס הזה.
+en	ui	Chinese	סינית
+en	ui	Hebrew	עברית
+en	ui	Russian	רוסית
+en	ui	Spanish	ספרדית
+en	ui	French	צרפתית
+en	ui	Portuguese	פורטוגזית
+en	ui	English	אנגלית
+en	ui	German	גרמנית
+en	ui	Italian	איטלקית
+en	ui	Japanese	יפנית
+es	ui	Inglés	אנגלית
+es	ui	Chino	סינית
+es	ui	Español	ספרדית
+es	ui	Francés	צרפתית
+es	ui	Portugués	פורטוגזית
+es	ui	Alemán	גרמנית
+es	ui	Italiano	איטלקית
