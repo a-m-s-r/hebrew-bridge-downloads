@@ -1,4 +1,4 @@
-ATECH-HEBREW-v1	2
+ATECH-HEBREW-v1	3
 es	ui	Continuar	המשיכי
 es	ui	Comprobar	בדקי
 es	ui	Abrir el cofre	פתחי את התיבה
@@ -218,3 +218,19 @@ es	ui	¡Hola! ¡Qué bueno volver a verte!	שלום! איזה כיף לראות 
 es	ui	¡Qué bueno verte! ¿Aprendemos algo nuevo?	איזה כיף לראות אותך! נלמד משהו חדש?
 es	ui	¡Te damos la bienvenida a las Ligas!	ברוכה הבאה לליגות!
 es	ui	¡Hola! Creaste tu perfil con éxito.	שלום! הפרופיל שלך נוצר בהצלחה.
+es	ui	Amigos/familia	חברים או משפחה
+es	ui	¿Cuánto inglés sabes?	מה רמת האנגלית שלך?
+es	ui	Estoy empezando a aprender inglés	אני רק מתחילה ללמוד אנגלית
+es	ui	Puedo mantener conversaciones simples	אני יכולה לנהל שיחות פשוטות
+es	ui	Puedo conversar sobre varios temas	אני יכולה לשוחח על מגוון נושאים
+es	ui	Sé algunas palabras comunes	אני מכירה כמה מילים נפוצות
+es	ui	elige cómo quieres empezar	בחרי איך תרצי להתחיל
+es	ui	empieza desde cero	התחילי מההתחלה
+es	ui	desde cero	מההתחלה
+es	ui	¿Por qué estás aprendiendo inglés?	למה את לומדת אנגלית?
+es	ui	¿Cuál es tu meta diaria?	מה יעד הלמידה היומי שלך?
+es	ui	solo por diversión	בשביל הכיף
+es	ui	para viajar	לקראת נסיעות
+es	ui	para estudiar	ללימודים
+es	ui	para el trabajo	לעבודה
+es	ui	para conectar con otras personas	כדי להכיר אנשים
