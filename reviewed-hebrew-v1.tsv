@@ -1,4 +1,4 @@
-ATECH-HEBREW-v1	3
+ATECH-HEBREW-v1	4
 es	ui	Continuar	המשיכי
 es	ui	Comprobar	בדקי
 es	ui	Abrir el cofre	פתחי את התיבה
@@ -234,3 +234,507 @@ es	ui	para viajar	לקראת נסיעות
 es	ui	para estudiar	ללימודים
 es	ui	para el trabajo	לעבודה
 es	ui	para conectar con otras personas	כדי להכיר אנשים
+es	base	amigo	חבר
+es	base	amiga	חברה
+es	base	amigos	חברים
+en	base	friends	חברים
+es	base	amigas	חברות
+es	base	niña	ילדה
+en	base	girl	ילדה
+es	base	niño	ילד
+en	base	boy	ילד
+es	base	mujer	אישה
+en	base	woman	אישה
+es	base	hombre	גבר
+en	base	man	גבר
+es	base	bebé	תינוק
+en	base	baby	תינוק
+es	base	abuela	סבתא
+en	base	grandmother	סבתא
+es	base	abuelo	סבא
+en	base	grandfather	סבא
+es	base	hija	בת
+en	base	daughter	בת
+es	base	hijo	בן
+en	base	son	בן
+es	base	tía	דודה
+en	base	aunt	דודה
+es	base	tío	דוד
+en	base	uncle	דוד
+es	base	prima	בת דודה
+es	base	primo	בן דוד
+es	base	marido	בעל
+es	base	familia	משפחה
+en	base	family	משפחה
+es	base	familias	משפחות
+en	base	families	משפחות
+es	base	profesora	מורה
+es	base	maestra	מורה
+es	base	doctor	רופא
+es	base	ciudad	עיר
+es	base	país	מדינה
+es	base	calle	רחוב
+es	base	parque	פארק
+es	base	tienda	חנות
+es	base	mercado	שוק
+es	base	supermercado	סופרמרקט
+en	base	supermarket	סופרמרקט
+es	base	restaurante	מסעדה
+en	base	restaurant	מסעדה
+es	base	cafetería	בית קפה
+en	base	café	בית קפה
+es	base	hotel	מלון
+en	base	hotel	מלון
+es	base	hospital	בית חולים
+en	base	hospital	בית חולים
+es	base	aeropuerto	נמל תעופה
+en	base	airport	נמל תעופה
+es	base	estación	תחנה
+es	base	tren	רכבת
+es	base	autobús	אוטובוס
+en	base	bus	אוטובוס
+es	base	coche	מכונית
+en	base	car	מכונית
+es	base	auto	מכונית
+es	base	bicicleta	אופניים
+en	base	bike	אופניים
+es	base	avión	מטוס
+en	base	plane	מטוס
+es	base	pasaporte	דרכון
+en	base	passport	דרכון
+es	base	maleta	מזוודה
+en	base	suitcase	מזוודה
+es	base	llave	מפתח
+en	base	key	מפתח
+es	base	puerta	דלת
+en	base	door	דלת
+es	base	ventana	חלון
+en	base	window	חלון
+es	base	habitación	חדר
+es	base	cama	מיטה
+en	base	bed	מיטה
+es	base	sofá	ספה
+en	base	sofa	ספה
+es	base	reloj	שעון
+en	base	clock	שעון
+es	base	teléfono	טלפון
+en	base	phone	טלפון
+es	base	computadora	מחשב
+en	base	computer	מחשב
+es	base	ordenador	מחשב
+es	base	mochila	תיק גב
+en	base	backpack	תיק גב
+es	base	zapato	נעל
+en	base	shoe	נעל
+es	base	zapatos	נעליים
+en	base	shoes	נעליים
+es	base	camisa	חולצה
+en	base	shirt	חולצה
+es	base	vestido	שמלה
+en	base	dress	שמלה
+es	base	pantalones	מכנסיים
+en	base	trousers	מכנסיים
+es	base	chaqueta	ז׳קט
+en	base	jacket	ז׳קט
+es	base	sombrero	כובע
+en	base	hat	כובע
+es	base	comida	אוכל
+en	base	food	אוכל
+es	base	bebida	משקה
+en	base	drink	משקה
+es	base	desayuno	ארוחת בוקר
+en	base	breakfast	ארוחת בוקר
+es	base	almuerzo	ארוחת צהריים
+es	base	pollo	עוף
+en	base	chicken	עוף
+es	base	pescado	דג
+en	base	fish	דג
+es	base	carne	בשר
+en	base	meat	בשר
+es	base	sopa	מרק
+en	base	soup	מרק
+es	base	ensalada	סלט
+en	base	salad	סלט
+es	base	tomate	עגבנייה
+en	base	tomato	עגבנייה
+es	base	patata	תפוח אדמה
+en	base	potato	תפוח אדמה
+es	base	zanahoria	גזר
+en	base	carrot	גזר
+es	base	cebolla	בצל
+en	base	onion	בצל
+es	base	limón	לימון
+en	base	lemon	לימון
+es	base	plátano	בננה
+en	base	banana	בננה
+es	base	banana	בננה
+es	base	fresa	תות שדה
+en	base	strawberry	תות שדה
+es	base	uva	ענב
+en	base	grape	ענב
+es	base	uvas	ענבים
+en	base	grapes	ענבים
+es	base	fruta	פרי
+en	base	fruit	פרי
+es	base	verduras	ירקות
+en	base	vegetables	ירקות
+es	base	galleta	עוגייה
+en	base	cookie	עוגייה
+es	base	pastel	עוגה
+en	base	cake	עוגה
+es	base	chocolate	שוקולד
+en	base	chocolate	שוקולד
+es	base	helado	גלידה
+en	base	ice cream	גלידה
+es	base	jugo	מיץ
+en	base	juice	מיץ
+es	base	zumo	מיץ
+es	base	limonada	לימונדה
+en	base	lemonade	לימונדה
+es	base	pimienta	פלפל
+en	base	pepper	פלפל
+es	base	mantequilla	חמאה
+en	base	butter	חמאה
+es	base	aceite	שמן
+en	base	oil	שמן
+es	base	vaso	כוס
+en	base	glass	כוס
+es	base	taza	ספל
+en	base	cup	ספל
+es	base	plato	צלחת
+en	base	plate	צלחת
+es	base	cuchara	כף
+en	base	spoon	כף
+es	base	tenedor	מזלג
+en	base	fork	מזלג
+es	base	cuchillo	סכין
+en	base	knife	סכין
+es	base	menú	תפריט
+en	base	menu	תפריט
+es	base	dinero	כסף
+en	base	money	כסף
+es	base	precio	מחיר
+en	base	price	מחיר
+es	base	día	יום
+en	base	day	יום
+es	base	semana	שבוע
+en	base	week	שבוע
+es	base	mes	חודש
+en	base	month	חודש
+es	base	año	שנה
+en	base	year	שנה
+es	base	hoy	היום
+en	base	today	היום
+es	base	ayer	אתמול
+en	base	yesterday	אתמול
+es	base	lunes	יום שני
+en	base	Monday	יום שני
+es	base	martes	יום שלישי
+en	base	Tuesday	יום שלישי
+es	base	miércoles	יום רביעי
+en	base	Wednesday	יום רביעי
+es	base	jueves	יום חמישי
+en	base	Thursday	יום חמישי
+es	base	viernes	יום שישי
+en	base	Friday	יום שישי
+es	base	sábado	שבת
+en	base	Saturday	שבת
+es	base	domingo	יום ראשון
+en	base	Sunday	יום ראשון
+es	base	enero	ינואר
+en	base	January	ינואר
+es	base	febrero	פברואר
+en	base	February	פברואר
+es	base	marzo	מרץ
+en	base	March	מרץ
+es	base	abril	אפריל
+en	base	April	אפריל
+es	base	mayo	מאי
+es	base	junio	יוני
+en	base	June	יוני
+es	base	julio	יולי
+en	base	July	יולי
+es	base	agosto	אוגוסט
+en	base	August	אוגוסט
+es	base	septiembre	ספטמבר
+en	base	September	ספטמבר
+es	base	octubre	אוקטובר
+en	base	October	אוקטובר
+es	base	noviembre	נובמבר
+en	base	November	נובמבר
+es	base	diciembre	דצמבר
+en	base	December	דצמבר
+es	base	invierno	חורף
+es	base	primavera	אביב
+es	base	verano	קיץ
+es	base	otoño	סתיו
+es	base	sol	שמש
+en	base	sun	שמש
+es	base	lluvia	גשם
+en	base	rain	גשם
+es	base	nieve	שלג
+en	base	snow	שלג
+es	base	viento	רוח
+en	base	wind	רוח
+es	base	cielo	שמיים
+en	base	sky	שמיים
+es	base	mar	ים
+en	base	sea	ים
+es	base	río	נהר
+en	base	river	נהר
+es	base	montaña	הר
+en	base	mountain	הר
+es	base	árbol	עץ
+en	base	tree	עץ
+es	base	flor	פרח
+en	base	flower	פרח
+es	base	caballo	סוס
+en	base	horse	סוס
+es	base	pájaro	ציפור
+en	base	bird	ציפור
+es	base	conejo	ארנב
+en	base	rabbit	ארנב
+es	base	vaca	פרה
+en	base	cow	פרה
+es	base	cerdo	חזיר
+en	base	pig	חזיר
+es	base	oveja	כבשה
+en	base	sheep	כבשה
+es	base	pato	ברווז
+en	base	duck	ברווז
+es	base	elefante	פיל
+en	base	elephant	פיל
+es	base	león	אריה
+en	base	lion	אריה
+es	base	tortuga	צב
+en	base	turtle	צב
+es	base	mariposa	פרפר
+en	base	butterfly	פרפר
+es	base	escuela	בית ספר
+en	base	school	בית ספר
+es	base	clase	כיתה
+en	base	class	כיתה
+es	base	lección	שיעור
+en	base	lesson	שיעור
+es	base	tarea	שיעורי בית
+en	base	homework	שיעורי בית
+es	base	pregunta	שאלה
+en	base	question	שאלה
+es	base	respuesta	תשובה
+en	base	answer	תשובה
+es	base	palabra	מילה
+en	base	word	מילה
+es	base	frase	ביטוי
+en	base	phrase	ביטוי
+es	base	idioma	שפה
+en	base	language	שפה
+es	base	inglés	אנגלית
+en	base	English	אנגלית
+es	base	ruso	רוסית
+en	base	Russian	רוסית
+es	base	español	ספרדית
+en	base	Spanish	ספרדית
+es	base	hebreo	עברית
+en	base	Hebrew	עברית
+es	base	leer	לקרוא
+es	base	escribir	לכתוב
+es	base	escuchar	להקשיב
+es	base	cocinar	לבשל
+es	base	dormir	לישון
+es	base	nadar	לשחות
+es	base	comprar	לקנות
+es	base	vender	למכור
+es	base	buscar	לחפש
+es	base	encontrar	למצוא
+es	base	bonito	יפה
+es	base	bonita	יפה
+es	base	hola, ¿cómo estás?	שלום, מה שלומך?
+en	base	hello, how are you?	שלום, מה שלומך?
+es	base	hola, ¿qué tal?	שלום, מה שלומך?
+es	base	muy bien, gracias	טוב מאוד, תודה
+en	base	very well, thank you	טוב מאוד, תודה
+es	base	¿cómo te llamas?	איך קוראים לך?
+en	base	what is your name?	איך קוראים לך?
+es	base	me llamo ana	קוראים לי אנה
+en	base	my name is anna	קוראים לי אנה
+es	base	¿cuál es tu nombre?	איך קוראים לך?
+es	base	me llamo eddy	קוראים לי אדי
+en	base	my name is eddy	קוראים לי אדי
+es	base	mucho gusto	נעים להכיר
+en	base	nice to meet you	נעים להכיר
+es	base	encantada de conocerte	נעים להכיר אותך
+es	base	hasta luego	להתראות
+en	base	see you later	להתראות
+es	base	hasta mañana	נתראה מחר
+en	base	see you tomorrow	נתראה מחר
+es	base	nos vemos mañana	נתראה מחר
+es	base	buenas tardes	צהריים טובים
+en	base	good afternoon	צהריים טובים
+es	base	buenas noches	לילה טוב
+en	base	good night	לילה טוב
+es	base	buenos días	בוקר טוב
+en	base	good morning	בוקר טוב
+es	base	de nada	בבקשה
+en	base	you're welcome	בבקשה
+es	base	muchas gracias	תודה רבה
+en	base	thank you very much	תודה רבה
+es	base	perdón	סליחה
+en	base	sorry	סליחה
+es	base	¿hablas inglés?	את מדברת אנגלית?
+en	base	do you speak english?	את מדברת אנגלית?
+es	base	¿puedes repetir, por favor?	תוכלי לחזור על זה, בבקשה?
+en	base	can you repeat, please?	תוכלי לחזור על זה, בבקשה?
+es	base	más despacio, por favor	יותר לאט, בבקשה
+en	base	more slowly, please	יותר לאט, בבקשה
+es	base	un café, por favor	קפה, בבקשה.
+en	base	a coffee, please	קפה, בבקשה.
+es	base	un té, por favor	תה, בבקשה.
+en	base	a tea, please	תה, בבקשה.
+es	base	un vaso de agua, por favor	כוס מים, בבקשה.
+en	base	a glass of water, please	כוס מים, בבקשה.
+es	base	café con leche	קפה עם חלב
+en	base	coffee with milk	קפה עם חלב
+es	base	té con leche	תה עם חלב
+en	base	tea with milk	תה עם חלב
+es	base	café sin azúcar	קפה בלי סוכר
+en	base	coffee without sugar	קפה בלי סוכר
+es	base	agua fría	מים קרים
+en	base	cold water	מים קרים
+es	base	agua caliente	מים חמים
+en	base	hot water	מים חמים
+es	base	té o café	תה או קפה?
+en	base	tea or coffee	תה או קפה?
+es	base	café o té	קפה או תה?
+en	base	coffee or tea	קפה או תה?
+es	base	leche o azúcar	חלב או סוכר?
+en	base	milk or sugar	חלב או סוכר?
+es	base	pan y queso	לחם וגבינה
+en	base	bread and cheese	לחם וגבינה
+es	base	una taza de té	ספל תה
+en	base	a cup of tea	ספל תה
+es	base	una taza de café	ספל קפה
+en	base	a cup of coffee	ספל קפה
+es	base	una botella de agua	בקבוק מים
+en	base	a bottle of water	בקבוק מים
+es	base	quiero un café	אני רוצה קפה.
+en	base	i want a coffee	אני רוצה קפה.
+es	base	quiero un té	אני רוצה תה.
+en	base	i want a tea	אני רוצה תה.
+es	base	quiero agua	אני רוצה מים.
+en	base	i want water	אני רוצה מים.
+es	base	quiero comer	אני רוצה לאכול.
+en	base	i want to eat	אני רוצה לאכול.
+es	base	quiero beber	אני רוצה לשתות.
+en	base	i want to drink	אני רוצה לשתות.
+es	base	la cuenta, por favor	חשבון, בבקשה.
+en	base	the bill, please	חשבון, בבקשה.
+es	base	¿cuánto cuesta?	כמה זה עולה?
+en	base	how much does it cost?	כמה זה עולה?
+es	base	¿dónde está el baño?	איפה השירותים?
+en	base	where is the bathroom?	איפה השירותים?
+es	base	¿dónde está la estación?	איפה התחנה?
+en	base	where is the station?	איפה התחנה?
+es	base	¿dónde vives?	איפה את גרה?
+en	base	where do you live?	איפה את גרה?
+es	base	mi familia	המשפחה שלי
+en	base	my family	המשפחה שלי
+es	base	mi madre	אמא שלי
+en	base	my mother	אמא שלי
+es	base	mi padre	אבא שלי
+en	base	my father	אבא שלי
+es	base	mi hermana	אחותי
+en	base	my sister	אחותי
+es	base	mi hermano	אחי
+en	base	my brother	אחי
+es	base	mi abuela	סבתא שלי
+en	base	my grandmother	סבתא שלי
+es	base	mi abuelo	סבא שלי
+en	base	my grandfather	סבא שלי
+es	base	mi casa	הבית שלי
+en	base	my house	הבית שלי
+es	base	tu casa	הבית שלך
+en	base	your house	הבית שלך
+es	base	mi libro	הספר שלי
+en	base	my book	הספר שלי
+es	base	un perro	כלב
+en	base	a dog	כלב
+es	base	un gato	חתול
+en	base	a cat	חתול
+es	base	una niña	ילדה
+en	base	a girl	ילדה
+es	base	un niño	ילד
+en	base	a boy	ילד
+es	base	una mujer	אישה
+en	base	a woman	אישה
+es	base	un hombre	גבר
+en	base	a man	גבר
+es	base	una manzana	תפוח
+en	base	an apple	תפוח
+es	base	un libro	ספר
+en	base	a book	ספר
+es	base	una escuela	בית ספר
+en	base	a school	בית ספר
+es	base	una casa	בית
+en	base	a house	בית
+es	base	una mesa	שולחן
+en	base	a table	שולחן
+es	base	una silla	כיסא
+en	base	a chair	כיסא
+es	base	el perro	הכלב
+en	base	the dog	הכלב
+es	base	el gato	החתול
+en	base	the cat	החתול
+es	base	la niña	הילדה
+en	base	the girl	הילדה
+es	base	el niño	הילד
+en	base	the boy	הילד
+es	base	la mujer	האישה
+en	base	the woman	האישה
+es	base	el hombre	הגבר
+en	base	the man	הגבר
+es	base	la casa	הבית
+en	base	the house	הבית
+es	base	el libro	הספר
+en	base	the book	הספר
+es	base	la escuela	בית הספר
+en	base	the school	בית הספר
+es	base	la mesa	השולחן
+en	base	the table	השולחן
+es	base	la silla	הכיסא
+en	base	the chair	הכיסא
+es	base	el café	הקפה
+en	base	the coffee	הקפה
+es	base	el té	התה
+en	base	the tea	התה
+es	base	el agua	המים
+en	base	the water	המים
+es	base	la leche	החלב
+en	base	the milk	החלב
+es	base	el azúcar	הסוכר
+en	base	the sugar	הסוכר
+es	base	el pan	הלחם
+en	base	the bread	הלחם
+es	base	la manzana	התפוח
+en	base	the apple	התפוח
+es	base	es mi madre	זו אמא שלי
+en	base	she is my mother	זו אמא שלי
+es	base	es mi padre	זה אבא שלי
+en	base	he is my father	זה אבא שלי
+es	base	ella es mi hermana	זו אחותי
+en	base	she is my sister	זו אחותי
+es	base	él es mi hermano	זה אחי
+en	base	he is my brother	זה אחי
+es	base	¿estás bien?	את בסדר?
+en	base	are you okay?	את בסדר?
+es	base	estoy bien	אני בסדר.
+en	base	i'm fine	אני בסדר.
+es	base	tengo frío	קר לי.
+en	base	i'm cold	קר לי.
+es	base	tengo calor	חם לי.
+en	base	i'm hot	חם לי.
+es	base	no tengo dinero	אין לי כסף.
+en	base	i don't have money	אין לי כסף.
+es	base	gracias por tu ayuda	תודה על העזרה שלך.
+en	base	thank you for your help	תודה על העזרה שלך.
+es	base	¿puedes ayudarme?	תוכלי לעזור לי?
+en	base	can you help me?	תוכלי לעזור לי?
