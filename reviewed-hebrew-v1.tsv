@@ -1,4 +1,4 @@
-ATECH-HEBREW-v1	7
+ATECH-HEBREW-v1	8
 es	ui	Continuar	המשיכי
 es	ui	Comprobar	בדקי
 es	ui	Abrir el cofre	פתחי את התיבה
@@ -11,14 +11,14 @@ es	base	por favor	בבקשה
 en	ui	Continue	המשיכי
 en	ui	Check	בדקי
 es	ui	Cancelar	ביטול
-es	ui	Cerrar	סגירה
+es	ui	Cerrar	סגרי
 es	ui	EMPEZAR	התחילי
 es	ui	NO, GRACIAS	לא, תודה
 es	ui	AHORA NO	לא עכשיו
 es	ui	Entendido	הבנתי
 es	ui	QUIZÁS MÁS TARDE	אולי מאוחר יותר
-es	ui	Sigue aprendiendo	המשיכי ללמוד
-es	ui	Salir	יציאה
+es	ui	Sigue aprendiendo	המשיכי ללמוד!
+es	ui	Salir	צאי
 es	ui	NUEVO	חדש
 es	ui	Buscar	חיפוש
 es	ui	Aceptar	אישור
@@ -34,7 +34,7 @@ es	ui	Volver a intentar	נסי שוב
 es	ui	Ocurrió un error. Intenta de nuevo más tarde.	אירעה שגיאה. נסי שוב מאוחר יותר.
 es	ui	Error	שגיאה
 es	ui	Volver	חזרה
-es	ui	GENIAL	מעולה
+es	ui	GENIAL	מעולה!
 es	ui	Ajedrez	שחמט
 es	ui	Enviado	נשלח
 es	ui	Activar	הפעלה
@@ -50,7 +50,7 @@ es	ui	ÉPICO	נדיר במיוחד
 es	ui	Cursos	קורסים
 es	ui	SALTAR	דלגי
 es	ui	Nombre	שם
-es	ui	¡Bien!	יפה!
+es	ui	¡Bien!	מעולה!
 es	ui	Música	מוזיקה
 es	ui	Guardar	שמירה
 es	ui	Obtener	לקבל
@@ -125,7 +125,7 @@ es	ui	Perfil	פרופיל
 es	ui	Repaso	חזרה על החומר
 es	ui	Cuento	סיפור
 es	ui	Omitir	דלגי
-es	ui	Correcto	נכון
+es	ui	Correcto	נכון!
 es	ui	Respuesta correcta:	התשובה הנכונה:
 es	ui	Construyendo tu curso…	בונים את הקורס שלך…
 es	ui	¡Completaste el curso!	סיימת את הקורס!
@@ -819,3 +819,45 @@ es	ui	סה״כ נקודות הניסיון	סך נקודות הניסיון
 en	ui	Incredible	מדהים!
 en	ui	New word	מילה חדשה
 en	ui	Where are you from?	מאיפה את?
+es	ui	¡Muy bien!	מעולה!
+es	ui	¡Fantástico!	נהדר!
+es	ui	¡Fantástica!	נהדרת!
+es	ui	¡Estupendo!	מצוין!
+es	ui	¡Maravilloso!	נפלא!
+es	ui	¡Asombroso!	מדהים!
+es	ui	¡Magnífico!	מעולה!
+es	ui	¡Espectacular!	מרשים מאוד!
+es	ui	¡Impresionante!	מרשים!
+es	ui	¡Brillante!	מבריק!
+es	ui	¡Fenomenal!	נהדר!
+es	ui	¡Sigue así!	המשיכי כך!
+es	ui	¡Lo estás haciendo muy bien!	את מצליחה נהדר!
+es	ui	¡Buen trabajo!	כל הכבוד!
+es	ui	¡Gran trabajo!	עבודה מצוינת!
+es	ui	¡Muy buen trabajo!	כל הכבוד!
+es	ui	¡Qué bien!	איזה יופי!
+es	ui	¡Así se hace!	כל הכבוד!
+es	ui	¡Eso es!	בדיוק!
+es	ui	¡Excelente trabajo!	עבודה מצוינת!
+es	ui	¡Lo hiciste genial!	עשית זאת מצוין!
+es	ui	¡Buen comienzo!	התחלה טובה!
+es	ui	¡Qué buena racha!	איזה רצף נהדר!
+es	ui	¡No te rindas!	אל תוותרי!
+es	ui	¡Ya casi!	עוד קצת!
+es	ui	¡Sigue practicando!	המשיכי לתרגל!
+es	ui	¡Estás mejorando!	את משתפרת!
+es	ui	¿Seguro que quieres salir?	את בטוחה שאת רוצה לצאת?
+es	ui	¿Quieres salir?	רוצה לצאת?
+es	ui	¿Estás segura?	את בטוחה?
+es	ui	De acuerdo	בסדר
+es	ui	Está bien	בסדר
+es	ui	Más tarde	מאוחר יותר
+es	ui	Siguiente	המשיכי
+es	ui	Inténtalo de nuevo	נסי שוב
+es	ui	No pierdas tu racha	אל תאבדי את הרצף שלך
+es	ui	¡Vuelve mañana!	חזרי מחר!
+es	ui	¡Hasta mañana!	להתראות מחר!
+es	ui	¡Vas muy bien!	את מתקדמת נהדר!
+es	ui	¡Felicitaciones!	כל הכבוד!
+es	ui	¡Enhorabuena!	כל הכבוד!
+es	ui	¡A seguir!	המשיכי כך!
