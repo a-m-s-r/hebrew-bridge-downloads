@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-28T16:12:15.237Z",
-  "description": "Atech 0.3.15 adult QA: course screenshot regressions, 820 reviewed entries, real translation download progress, deferred foreground update check, 171 assertions. Full lesson rendering and APK auto-install unverified.",
-  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.15/Atech-patch-0.3.15.mpp",
+  "created_at": "2026-12-28T16:47:00.788Z",
+  "description": "Atech 0.3.17 adult QA, Hebrew-first picker, beginner English only under Hebrew, original English resources restored, source flags, RTL and 862 reviewed text entries. Direct delta installer is compiled but private enrollment and device installation are pending.",
+  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.17/Atech-patch-0.3.17.mpp",
   "signature_download_url": "",
-  "version": "0.3.15"
+  "version": "0.3.17"
 }
