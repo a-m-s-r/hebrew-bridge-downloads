@@ -1,4 +1,4 @@
-ATECH-HEBREW-v1	4
+ATECH-HEBREW-v1	5
 es	ui	Continuar	המשיכי
 es	ui	Comprobar	בדקי
 es	ui	Abrir el cofre	פתחי את התיבה
@@ -738,3 +738,28 @@ es	base	gracias por tu ayuda	תודה על העזרה שלך.
 en	base	thank you for your help	תודה על העזרה שלך.
 es	base	¿puedes ayudarme?	תוכלי לעזור לי?
 en	base	can you help me?	תוכלי לעזור לי?
+es	ui	Completa un nivel	השלימי שלב
+es	ui	¡Cada día mejor!	כל יום את משתפרת!
+es	ui	VELOZ	מהירה במיוחד
+es	ui	PALABRA NUEVA	מילה חדשה
+es	ui	palabras aprendidas en inglés	מילים שלמדת באנגלית
+es	ui	תרגמו את המשפט	תרגמי את המשפט
+es	ui	בדיקה	בדקי
+es	ui	השלימו את השיחה	השלימי את השיחה
+es	ui	חזרה לביאה	חזרי על מה ששמעת
+es	ui	המשך השיעור	המשיכי בשיעור
+es	ui	לפתוח את החזה	פתחי את התיבה
+es	ui	באנגלית, לבקש משהו, אתה פשוט אומר את השם, כמו קפה.	באנגלית, כדי לבקש משהו, פשוט אמרי מה את רוצה, למשל קפה.
+es	ui	אתה לא צריך מאמר או פועל, זה דרך ישירה אדיב.	בדוגמאות כאן אין צורך בתווית יידוע או בפועל. זו דרך ישירה ומנומסת לבקש משהו.
+es	ui	¿6 lecciones hoy? Ya conoces la marca que debes superar mañana.	6 שיעורים היום? מחר תוכלי לשבור את השיא!
+es	base	Té, por favor.	תה, בבקשה.
+es	base	Agua, por favor.	מים, בבקשה.
+es	base	agua y té	מים ותה
+es	base	agua o té	מים או תה?
+es	base	y	ו־
+es	base	o	או
+es	base	por	עבור
+es	base	favor	טובה
+es	base	adiós	להתראות
+es	base	azúcar	סוכר
+es	base	con	עם
