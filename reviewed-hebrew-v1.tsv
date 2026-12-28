@@ -1,4 +1,4 @@
-ATECH-HEBREW-v1	6
+ATECH-HEBREW-v1	7
 es	ui	Continuar	המשיכי
 es	ui	Comprobar	בדקי
 es	ui	Abrir el cofre	פתחי את התיבה
@@ -797,3 +797,25 @@ es	ui	Francés	צרפתית
 es	ui	Portugués	פורטוגזית
 es	ui	Alemán	גרמנית
 es	ui	Italiano	איטלקית
+es	ui	Buenos amigos	חברות טובות
+es	ui	Grandes amigos	חברות קרובות
+es	ui	Mejores amigos	החברות הכי טובות
+es	ui	Almas gemelas	נפשות תאומות
+es	ui	Comprométete con tu meta	התחייבי ליעד שלך
+es	ui	¡Hoy es un gran día!	איזה יום נהדר!
+es	ui	Ya completaste 9 lecciones. ¿Puedes repetir la hazaña mañana?	כבר השלמת 9 שיעורים! תוכלי לחזור על ההישג מחר?
+es	ui	INCREÍBLE	מדהים!
+es	ui	¿De dónde eres?	מאיפה את?
+es	ui	מאיפה אתה?	מאיפה את?
+es	ui	הסבר לתשובה שלי	הסבר על התשובה שלי
+es	ui	Explica mi respuesta	הסבר על התשובה שלי
+es	ui	באנגלית, המילה או משמש לבחירה בין אפשרויות.	באנגלית, המילה or (או) משמשת לבחירה בין אפשרויות.
+es	ui	לדוגמה, תה או קפה? האם תה או קפה מתכוון? בספרדית	לדוגמה, Tea or coffee? פירושו ״תה או קפה?״ בעברית.
+es	ui	באנגלית, להציע אפשרויות, באפשרותך להשתמש בשמות בלבד ללא פריט.	כשמציעים אפשרויות באנגלית, אפשר להשתמש בשמות עצם ללא תווית יידוע.
+es	ui	הנה, קפה פירושו קפה ועובד לבד.	כאן, coffee פירושו קפה, ואפשר להשתמש בו ללא תווית יידוע.
+es	ui	Continue	המשיכי
+es	ui	Total XP	סך נקודות הניסיון
+es	ui	סה״כ נקודות הניסיון	סך נקודות הניסיון
+en	ui	Incredible	מדהים!
+en	ui	New word	מילה חדשה
+en	ui	Where are you from?	מאיפה את?
