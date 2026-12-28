@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-28T15:24:38.288Z",
-  "description": "Atech 0.3.11 adult QA candidate. Native in-app reviewed translation update feed, 219 entries, no APK reinstall for catalog corrections; 97 local checks and combined patch compilation passed. Full course visual QA pending.",
-  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.11/Atech-patch-0.3.11.mpp",
+  "created_at": "2026-12-28T15:40:42.001Z",
+  "description": "Atech 0.3.12 adult QA. Hebrew base selector, observed onboarding repair, 739 remotely updateable source-scoped labels, native Morphe launch trigger, 125 focused checks. Full course and Morphe installation pending verification.",
+  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.12/Atech-patch-0.3.12.mpp",
   "signature_download_url": "",
-  "version": "0.3.11"
+  "version": "0.3.12"
 }
