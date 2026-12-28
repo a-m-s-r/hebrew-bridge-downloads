@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-28T15:50:09.206Z",
-  "description": "Atech 0.3.13 adult course QA candidate: metadata-driven answer-bank and hint fixes, 764 reviewed catalog entries, 151 checks, all six combined patches compile. Full course device QA pending.",
-  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.13/Atech-patch-0.3.13.mpp",
+  "created_at": "2026-12-28T15:57:09.714Z",
+  "description": "Atech 0.3.14 adult QA: clear beginner English source label, reviewed mixed-language menu/course/streak corrections outside lessons; 798 data entries, all six combined patches compiled.",
+  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.14/Atech-patch-0.3.14.mpp",
   "signature_download_url": "",
-  "version": "0.3.13"
+  "version": "0.3.14"
 }
