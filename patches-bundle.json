@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-28T11:35:18.175Z",
-  "description": "Atech 0.3.10. Word-bank locale and shared native renderer fix, styled explanations, corrected feminine commands, settings version marker. Compiled APK resource table verified, 89 checks passed, adult QA only.",
-  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.10/Atech-patch-0.3.10.mpp",
+  "created_at": "2026-12-28T15:24:38.288Z",
+  "description": "Atech 0.3.11 adult QA candidate. Native in-app reviewed translation update feed, 219 entries, no APK reinstall for catalog corrections; 97 local checks and combined patch compilation passed. Full course visual QA pending.",
+  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.11/Atech-patch-0.3.11.mpp",
   "signature_download_url": "",
-  "version": "0.3.10"
+  "version": "0.3.11"
 }
