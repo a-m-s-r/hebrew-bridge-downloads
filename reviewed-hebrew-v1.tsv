@@ -1,4 +1,4 @@
-ATECH-HEBREW-v1	8
+ATECH-HEBREW-v1	9
 es	ui	Continuar	המשיכי
 es	ui	Comprobar	בדקי
 es	ui	Abrir el cofre	פתחי את התיבה
@@ -861,3 +861,60 @@ es	ui	¡Vas muy bien!	את מתקדמת נהדר!
 es	ui	¡Felicitaciones!	כל הכבוד!
 es	ui	¡Enhorabuena!	כל הכבוד!
 es	ui	¡A seguir!	המשיכי כך!
+es	ui	Fichas	כרטיסיות תרגול
+es	ui	Desarrolla tu vocabulario	הרחיבי את אוצר המילים שלך
+es	ui	Muy bien, ¡aumentemos tu vocabulario!	מעולה! נרחיב את אוצר המילים שלך
+es	ui	Colecciones	אוספים
+es	ui	Explora la Guía	עייני במדריך
+es	ui	Una nota útil	הנה טיפ שימושי!
+es	ui	Explica mi error	הסבר על הטעות שלי
+es	ui	Vamos a corregir algunos errores. ¡No necesitarás energía!	בואי נתקן כמה טעויות. לא תצטרכי אנרגיה!
+es	ui	Excelente repaso	חזרה מצוינת!
+es	ui	¡Adiós, error!	להתראות, טעות!
+es	ui	¡Libre de errores!	בלי טעויות!
+es	ui	¡Corregiste el error!	תיקנת את הטעות!
+es	ui	Error anterior	טעות קודמת
+es	ui	¡No más errores!	אין יותר טעויות!
+es	ui	Errores	טעויות
+es	ui	Corrige estos errores para perfeccionar tus unidades. ¡Obtendrás el doble de EXP!	תקני את הטעויות כדי לחזק את הידע שלך. תקבלי נקודות ניסיון כפולות!
+es	ui	Repaso de errores	חזרה על טעויות
+es	ui	¡Corrige estos errores para fortalecer tus conocimientos y obtener 5 EXP extra!	תקני את הטעויות כדי לחזק את הידע שלך וקבלי עוד 5 נקודות ניסיון!
+es	ui	¡0 errores!	אפס טעויות!
+es	ui	No tuviste errores. ¿Eres una supercomputadora?	לא טעית בכלל. את במקרה מחשב־על?
+es	ui	Con 1 error, el círculo se vuelve amarillo	טעות אחת צובעת את העיגול בצהוב
+es	ui	Con 2 errores, el círculo se vuelve naranja	שתי טעויות צובעות את העיגול בכתום
+es	ui	¡Ni un error!	אף לא טעות אחת!
+es	ui	¡Ahora dale un repaso!	עכשיו חזרי על החומר!
+es	ui	Repaso rápido	חזרה מהירה
+es	ui	Repaso de hoy	החזרה של היום
+es	ui	Apuntes	הערות והסברים
+es	ui	MOSTRAR TIPS	הציגי טיפים
+es	ui	Tiro al blanco	תרגול ממוקד
+es	ui	¡Repasaste todos tus errores!	חזרת על כל הטעויות שלך!
+es	ui	¡Forma pares con todas las palabras antes de que el tiempo se agote y recibe una estrella!	התאימי את כל זוגות המילים לפני שייגמר הזמן וקבלי כוכב!
+es	ui	¡Forma pares con todas las palabras antes de que el tiempo se agote y recibe la segunda estrella!	התאימי את כל זוגות המילים לפני שייגמר הזמן וקבלי את הכוכב השני!
+es	ui	¡Forma pares con todas las palabras antes de que el tiempo se agote y recibe la última estrella!	התאימי את כל זוגות המילים לפני שייגמר הזמן וקבלי את הכוכב האחרון!
+es	ui	Parejas locas	אתגר התאמת זוגות
+es	ui	Parejas locas al extremo	אתגר התאמת זוגות מתקדם
+es	ui	Perderás tu progreso en las Parejas locas	אם תצאי, תאבדי את ההתקדמות שלך באתגר התאמת הזוגות
+es	ui	NO PUEDO ESCUCHAR AHORA	אני לא יכולה להאזין עכשיו
+es	ui	El audio no se oye correctamente.	לא שומעים את ההקלטה כמו שצריך.
+es	ui	El audio no se reproduce.	ההקלטה לא מתנגנת.
+es	ui	El ejercicio no tiene sentido.	התרגיל לא הגיוני.
+es	ui	PULSA	לחצי
+es	ui	Tocar para volver a intentar	לחצי כדי לנסות שוב
+es	ui	¡Una nueva racha! Practica cada día y ayúdala a crecer.	התחלת רצף חדש! תרגלי בכל יום כדי להאריך אותו.
+es	ui	¡Ha nacido una racha! Practica cada día para formar un hábito.	נולד רצף חדש! תרגלי בכל יום והפכי את הלמידה להרגל.
+es	ui	¡Una nueva racha se enciende! Practica a diario y la harás brillar cada día más.	רצף חדש נדלק! תרגלי בכל יום והוא יאיר יותר ויותר.
+es	ui	Forma un hábito fuerte con recordatorios de práctica	בססי הרגל למידה עם תזכורות לתרגול
+es	ui	¡Ahora Duo te enviará recordatorios cuando sea más probable que practiques!	מעכשיו Duo יזכיר לך לתרגל בזמן שנוח לך יותר!
+es	ui	Protege tu racha si no practicas por un día.	שמרי על הרצף גם אם דילגת על יום תרגול.
+es	ui	¡Es hora de practicar!	הגיע הזמן לתרגל!
+es	ui	¡Revive tu hábito de aprendizaje!	חזרי להרגל הלמידה שלך!
+es	ui	¡Programa una Alarma de racha para que no se te olvide practicar!	הגדירי תזכורת לרצף למקרה שתשכחי לתרגל!
+es	ui	Prácticas sin límites	תרגול ללא הגבלה
+es	ui	¡Ahora todos pueden usar la pestaña de práctica gratis!	מעכשיו לכולן יש גישה בחינם לתרגול המיומנויות בלשונית התרגול!
+es	ui	¡Practica de nuevo mañana para completar el Desafío del fin de semana!	תרגלי גם מחר כדי להשלים את אתגר סוף השבוע!
+es	ui	¡Practica dos días seguidos más para completar el Desafío del fin de semana!	תרגלי עוד יומיים ברצף כדי להשלים את אתגר סוף השבוע!
+es	ui	¿Errores? ¿Qué errores?	טעויות? אילו טעויות?
+es	ui	El verdadero error es subestimarte.	הטעות האמיתית היא להמעיט בערכך.
