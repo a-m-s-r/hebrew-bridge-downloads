@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-29T22:44:00Z",
-  "description": "## 0.3.25 (2026-12-29)\n\n### Bug Fixes\n\n* **Duolingo - Hebrew lesson interface:** Fix selected answer RTL override, preserve English target direction.\n* **Duolingo - Hebrew lesson interface:** Prevent repatching stale cached versions and report actual installed version.\n\nAdult QA only; full units and automatic installation not verified.",
-  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.25-qa/Atech-patch-0.3.25-qa.mpp",
+  "created_at": "2026-12-29T23:02:00Z",
+  "description": "## 0.3.26 (2026-12-29)\n\n### Bug Fixes\n\n* **Duolingo - Hebrew lesson interface:** Whole-word בבקשה grouping candidate for adjacent por/favor answer-bank tokens; original grading model unchanged.\n\nAdult QA only; local tests passed, actual exercise and automatic installation remain unverified.",
+  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.26-qa/Atech-patch-0.3.26-qa.mpp",
   "signature_download_url": "",
-  "version": "0.3.25"
+  "version": "0.3.26"
 }
