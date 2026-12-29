@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-29T21:44:00Z",
-  "description": "Atech 0.3.20 adult QA only. Bounded beginner phrase and aligned hint improvements; QA updater channel separated. Full unit and native auto-install unverified.",
-  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.20-qa/Atech-patch-0.3.20-qa.mpp",
+  "created_at": "2026-12-29T21:54:00Z",
+  "description": "Atech 0.3.21 adult QA only. Metadata-driven choice phrases, feedback and token-language overrides; template QA diagnostics. Full unit and native auto-install unverified.",
+  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.21-qa/Atech-patch-0.3.21-qa.mpp",
   "signature_download_url": "",
-  "version": "0.3.20"
+  "version": "0.3.21"
 }
