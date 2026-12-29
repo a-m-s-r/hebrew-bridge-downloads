@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-29T21:54:00Z",
-  "description": "Atech 0.3.21 adult QA only. Metadata-driven choice phrases, feedback and token-language overrides; template QA diagnostics. Full unit and native auto-install unverified.",
-  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.21-qa/Atech-patch-0.3.21-qa.mpp",
+  "created_at": "2026-12-29T22:16:00Z",
+  "description": "Atech 0.3.22 adult QA only. Flashcard Rive prompt and image labels, explanation/regression fixes, reward and puzzle UI, preserves puzzles. Full unit and native auto-install unverified.",
+  "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.22-qa/Atech-patch-0.3.22-qa.mpp",
   "signature_download_url": "",
-  "version": "0.3.21"
+  "version": "0.3.22"
 }
