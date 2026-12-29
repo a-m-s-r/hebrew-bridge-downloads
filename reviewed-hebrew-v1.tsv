@@ -1,4 +1,4 @@
-ATECH-HEBREW-v1	10
+ATECH-HEBREW-v1	11
 es	ui	Continuar	המשיכי
 es	ui	Comprobar	בדקי
 es	ui	Abrir el cofre	פתחי את התיבה
@@ -934,3 +934,13 @@ es	base	leche	חלב
 es	ui	קפהואתה?	קפה או תה?
 es	ui	באנגלית, ברוכים הבאים! הוא משמש לברך מישהו מגיע.	באנגלית, אומרים Welcome! כדי לקבל את פניה של מישהי או את פניו של מישהו שמגיע.
 es	ui	פירושו ברוכים הבאים! בספרדית	פירוש המילה Welcome! בעברית הוא ״ברוכה הבאה״ או ״ברוך הבא״.
+es	base	¿Azúcar o leche?	סוכר או חלב?
+es	base	con leche y azúcar	עם חלב וסוכר
+es	base	leche y azúcar	חלב וסוכר
+es	ui	Se usa para decir que algo tiene o está acompañado de otra cosa, como tea with milk.	משתמשים במילה כדי לומר שמשהו מכיל דבר נוסף או מגיע יחד איתו, למשל tea with milk.
+es	ui	Se usa para hablar de la bebida blanca que pones en el té.	משתמשים במילה כדי לתאר את המשקה הלבן שמוסיפים לתה.
+es	ui	¡Así van tus desafíos del día!	כך את מתקדמת במשימות היומיות שלך!
+es	ui	Desafío de diciembre	אתגר דצמבר
+es	ui	¡Estás a menos de mitad de camino de tu recompensa de 30 días de la Sociedad de rachas extensas!	עדיין לא הגעת למחצית הדרך לפרס של 30 יום במועדון הרצפים הארוכים!
+es	ui	מיםותה	מים ותה
+es	ui	באנגלית, משמעות המילה la palabra with היא עם.	באנגלית, משמעות המילה with היא ״עם״.
