@@ -1,6 +1,6 @@
 {
   "created_at": "2026-12-29T22:33:00Z",
-  "description": "Atech 0.3.24 adult QA only. Legacy grading gloss translation and RTL, preserves English answers, visible updater and puzzles. Automatic install and full units unverified.",
+  "description": "## 0.3.24 (2026-12-29)\n\n### Bug Fixes\n\n* **Duolingo - Hebrew lesson interface:** Translate source-language grading feedback and align Hebrew glosses right; retain original English answers and scoring.\n* **Duolingo - Hebrew lesson interface:** Retain visible updater and puzzles.\n\nAdult QA only; full units and automatic installation not verified.",
   "download_url": "https://github.com/a-m-s-r/hebrew-bridge-downloads/releases/download/atech-0.3.24-qa/Atech-patch-0.3.24-qa.mpp",
   "signature_download_url": "",
   "version": "0.3.24"
